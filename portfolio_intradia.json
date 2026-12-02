@@ -2,8 +2,16 @@
   "version": 1,
   "estrategias": {
     "EMA_RAPIDA": {
-      "capital": 185.1923728463234,
-      "posiciones": {},
+      "capital": -0.17436513794038433,
+      "posiciones": {
+        "BTC-USD": {
+          "unidades": 0.003076,
+          "entry": 60202.07,
+          "stop": 59909.58,
+          "tp": 60689.54,
+          "hora": "2026-12-02 02:55"
+        }
+      },
       "historial": [
         {
           "ticker": "MSFT",
