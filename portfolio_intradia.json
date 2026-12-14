@@ -264,16 +264,8 @@
       ]
     },
     "RSI_SCALP": {
-      "capital": -0.18216865116249892,
-      "posiciones": {
-        "AAPL": {
-          "unidades": 0.536009,
-          "entry": 339.77,
-          "stop": 337.9,
-          "tp": 342.89,
-          "hora": "2026-12-11 10:46"
-        }
-      },
+      "capital": 180.66368684590802,
+      "posiciones": {},
       "historial": [
         {
           "ticker": "BTC-USD",
@@ -586,6 +578,14 @@
           "pnl": -1.57,
           "motivo": "STOP",
           "hora": "2026-11-30 16:19"
+        },
+        {
+          "ticker": "AAPL",
+          "entrada": 339.77,
+          "salida": 337.73,
+          "pnl": -1.27,
+          "motivo": "STOP",
+          "hora": "2026-12-14 11:32"
         }
       ]
     }
