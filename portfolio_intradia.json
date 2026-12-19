@@ -264,16 +264,8 @@
       ]
     },
     "RSI_SCALP": {
-      "capital": -0.16282031495794058,
-      "posiciones": {
-        "BTC-USD": {
-          "unidades": 0.003853,
-          "entry": 46884.47,
-          "stop": 46722.43,
-          "tp": 47154.53,
-          "hora": "2026-12-19 13:57"
-        }
-      },
+      "capital": 181.2511450121091,
+      "posiciones": {},
       "historial": [
         {
           "ticker": "BTC-USD",
@@ -594,6 +586,14 @@
           "pnl": -1.27,
           "motivo": "STOP",
           "hora": "2026-12-14 11:32"
+        },
+        {
+          "ticker": "BTC-USD",
+          "entrada": 46884.47,
+          "salida": 47130.95,
+          "pnl": 0.77,
+          "motivo": "TAKE PROFIT",
+          "hora": "2026-12-19 16:49"
         }
       ]
     }
