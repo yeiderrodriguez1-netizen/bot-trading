@@ -264,8 +264,16 @@
       ]
     },
     "RSI_SCALP": {
-      "capital": 181.2511450121091,
-      "posiciones": {},
+      "capital": -0.20394825328409638,
+      "posiciones": {
+        "BTC-USD": {
+          "unidades": 0.003675,
+          "entry": 49326.21,
+          "stop": 48990.12,
+          "tp": 49886.35,
+          "hora": "2026-12-25 10:52"
+        }
+      },
       "historial": [
         {
           "ticker": "BTC-USD",
