@@ -2,16 +2,8 @@
   "version": 1,
   "estrategias": {
     "EMA_RAPIDA": {
-      "capital": -0.1867901048544809,
-      "posiciones": {
-        "BTC-USD": {
-          "unidades": 0.003825,
-          "entry": 48061.21,
-          "stop": 47860.92,
-          "tp": 48395.02,
-          "hora": "2026-12-29 19:31"
-        }
-      },
+      "capital": 184.64658752337127,
+      "posiciones": {},
       "historial": [
         {
           "ticker": "MSFT",
@@ -268,6 +260,14 @@
           "pnl": -1.18,
           "motivo": "STOP",
           "hora": "2026-12-03 04:34"
+        },
+        {
+          "ticker": "BTC-USD",
+          "entrada": 48061.21,
+          "salida": 48370.82,
+          "pnl": 1.0,
+          "motivo": "TAKE PROFIT",
+          "hora": "2026-12-30 02:14"
         }
       ]
     },
